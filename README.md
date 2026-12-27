@@ -91,7 +91,7 @@ Plataforma web de acessibilidade digital desenvolvida como Trabalho de Conclusã
 <!-- ---------- ALMANAQUE BRASILEIRO ---------- -->
   <p>
     <a href="https://github.com/EdOc-PS/almanaque-brasileiro-react-native" style="text-decoration:none;">
-      <img src="https://img.shields.io/badge/ALMANAQUE_BRASILEIRO-repositório-black?style=for-the-badge&logo=github&logoColor=white&color=FF6B6B"/>
+      <img src="https://img.shields.io/badge/GREENHOUSE-repositório-black?style=for-the-badge&logo=github&logoColor=white&color=FC9E42"/>
     </a>
   </p>
 
